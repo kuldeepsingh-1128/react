@@ -1,0 +1,19 @@
+*{
+  /* background-color: black; */
+  align-items:center ;
+  text-align: center;
+}
+
+.card{
+  
+  background-color: red ;
+  height: 200px;
+  width: 500px;
+}
+
+.nav{
+
+  background-color: aqua;
+  padding: 20px;
+  margin: 0;
+}
